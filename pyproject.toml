@@ -11,13 +11,6 @@ dependencies = [
     "django>=6.1.3",
 ]
 
-[project.scripts]
-w10-task2 = "w10_task2:main"
-
-[build-system]
-requires = ["uv_build>=0.13.10,<0.14.0"]
-build-backend = "uv_build"
-
 [dependency-groups]
 dev = [
     "django-debug-toolbar>=8.0.0",
